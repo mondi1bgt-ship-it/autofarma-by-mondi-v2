@@ -1,0 +1,10 @@
+{
+  "category.afk_hunter": "Autofarma",
+  "key.afk_hunter.open_gui": "Open menu",
+  "key.afk_hunter.toggle": "Toggle bot",
+  "key.afk_hunter.set_chest": "Set ender chest",
+  "key.afk_hunter.return": "Go to ender chest",
+  "key.afk_hunter.vision": "Mob vision",
+  "key.afk_hunter.set_npc": "Set NPC",
+  "key.afk_hunter.set_farm": "Set return point"
+}

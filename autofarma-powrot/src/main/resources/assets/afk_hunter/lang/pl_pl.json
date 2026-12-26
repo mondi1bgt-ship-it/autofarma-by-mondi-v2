@@ -1,0 +1,10 @@
+{
+  "category.afk_hunter": "Autofarma",
+  "key.afk_hunter.open_gui": "Otwórz menu",
+  "key.afk_hunter.toggle": "Włącz / wyłącz bota",
+  "key.afk_hunter.set_chest": "Ustaw ender chest",
+  "key.afk_hunter.return": "Idź do ender chesta",
+  "key.afk_hunter.vision": "Widzenie mobów przez ściany",
+  "key.afk_hunter.set_npc": "Ustaw NPC",
+  "key.afk_hunter.set_farm": "Ustaw punkt powrotu"
+}
