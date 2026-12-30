@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "autofarma_komenda",
+  "version": "${version}",
+  "name": "Autofarma - auto komenda",
+  "environment": "client",
+  "entrypoints": { "client": ["autofarma.komenda.KomendaMod"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.9", "fabric-api": "*" }
+}
